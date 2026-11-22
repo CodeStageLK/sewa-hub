@@ -14,10 +14,12 @@ Copy-Item .env.example .env
 pnpm dev
 ```
 
-Set `VITE_API_BASE_URL` in `.env` to the backend's versioned HTTP(S) API base.
-Vite exposes this variable to the browser; never put secrets in `VITE_` variables.
-Set `VITE_PORTAL_URL` to the separate operational portal origin. The development
-server uses port 5173.
+Production builds use `VITE_API_BASE_URL` for the backend's versioned HTTP(S)
+API. Local development uses Vite's same-origin `/api` proxy to the backend at
+`http://localhost:3000`; set `VITE_API_PROXY_TARGET` to override that target.
+Vite exposes `VITE_` variables to the browser, so never put secrets in them.
+Set `VITE_PORTAL_URL` to the separate operational portal origin. The
+development server uses port 5173.
 
 ## Commands
 

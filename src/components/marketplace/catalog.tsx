@@ -1,20 +1,24 @@
 import { ArrowRight, FolderTree } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Card } from '@/components/ui/display';
+import { Card, CardContent, CardFooter } from '@/components/ui/display';
 import { Button } from '@/components/ui/button';
 import type { Category, Service } from '@/types/catalog';
 
 export function CategoryCard({ category }: { category: Category }) {
   return (
-    <Card className="flex h-full flex-col p-5 transition-shadow hover:shadow-md">
-      <div className="mb-4 grid h-12 w-12 place-items-center rounded-lg bg-secondary/10 text-secondary">
-        <FolderTree className="h-6 w-6" aria-hidden="true" />
-      </div>
-      <h2 className="text-lg font-semibold text-primary">{category.name}</h2>
-      {category.description ? <p className="mt-2 line-clamp-3 flex-1 text-sm text-foreground-secondary">{category.description}</p> : null}
-      <Link className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary" to={`/categories/${category.slug}`}>
-        Browse category <ArrowRight className="h-4 w-4" aria-hidden="true" />
-      </Link>
+    <Card className="h-full transition-shadow hover:shadow-md">
+      <CardContent className="flex h-full flex-col p-5">
+        <div className="mb-4 grid h-12 w-12 place-items-center rounded-lg bg-secondary/10 text-secondary">
+          <FolderTree className="h-6 w-6" aria-hidden="true" />
+        </div>
+        <h2 className="text-lg font-semibold text-primary">{category.name}</h2>
+        {category.description ? <p className="mt-2 line-clamp-3 flex-1 text-sm text-foreground-secondary">{category.description}</p> : null}
+        <CardFooter className="mt-5 p-0">
+          <Link className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary" to={`/categories/${category.slug}`}>
+            Browse category <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </CardFooter>
+      </CardContent>
     </Card>
   );
 }
@@ -26,9 +30,11 @@ export function CategoryGrid({ categories }: { categories: Category[] }) {
 export function SubcategoryCard({ category, parentSlug }: { category: Category; parentSlug: string }) {
   return (
     <Link to={`/categories/${parentSlug}/${category.slug}`} className="block">
-      <Card className="h-full p-5 transition-shadow hover:shadow-md">
-        <h3 className="font-semibold text-primary">{category.name}</h3>
-        {category.description ? <p className="mt-2 line-clamp-3 text-sm text-foreground-secondary">{category.description}</p> : null}
+      <Card className="h-full transition-shadow hover:shadow-md">
+        <CardContent className="p-5">
+          <h3 className="font-semibold text-primary">{category.name}</h3>
+          {category.description ? <p className="mt-2 line-clamp-3 text-sm text-foreground-secondary">{category.description}</p> : null}
+        </CardContent>
       </Card>
     </Link>
   );
@@ -36,13 +42,17 @@ export function SubcategoryCard({ category, parentSlug }: { category: Category; 
 
 export function ServiceCard({ service }: { service: Service }) {
   return (
-    <Card className="flex h-full flex-col p-5 transition-shadow hover:shadow-md">
-      <p className="text-xs font-semibold uppercase tracking-wide text-secondary">{service.category?.name}</p>
-      <h2 className="mt-2 text-lg font-semibold text-primary">{service.name}</h2>
-      {service.description ? <p className="mt-2 line-clamp-4 flex-1 text-sm text-foreground-secondary">{service.description}</p> : null}
-      <Link className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary" to={`/services/${service.slug}`}>
-        View service <ArrowRight className="h-4 w-4" aria-hidden="true" />
-      </Link>
+    <Card className="h-full transition-shadow hover:shadow-md">
+      <CardContent className="flex h-full flex-col p-5">
+        <p className="text-xs font-semibold uppercase tracking-wide text-secondary">{service.category?.name}</p>
+        <h2 className="mt-2 text-lg font-semibold text-primary">{service.name}</h2>
+        {service.description ? <p className="mt-2 line-clamp-4 flex-1 text-sm text-foreground-secondary">{service.description}</p> : null}
+        <CardFooter className="mt-5 p-0">
+          <Link className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary" to={`/services/${service.slug}`}>
+            View service <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </CardFooter>
+      </CardContent>
     </Card>
   );
 }

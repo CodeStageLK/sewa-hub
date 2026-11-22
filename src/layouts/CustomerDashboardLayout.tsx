@@ -32,7 +32,7 @@ export function CustomerDashboardLayout() {
           onClick={() => setMobileOpen(false)}
           className={({ isActive }) =>
             `block min-h-11 rounded-md px-3 py-2.5 text-sm font-medium ${
-              isActive ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-muted'
+              isActive ? 'bg-secondary text-secondary-foreground' : 'text-foreground hover:bg-muted'
             }`
           }
         >
@@ -78,7 +78,7 @@ export function CustomerDashboardLayout() {
 
       {mobileOpen ? (
         <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true" aria-label="Account navigation">
-          <button type="button" className="absolute inset-0 bg-primary/40" aria-label="Close account navigation" onClick={() => setMobileOpen(false)} />
+          <button type="button" className="absolute inset-0 bg-card-featured-bg/70" aria-label="Close account navigation" onClick={() => setMobileOpen(false)} />
           <aside className="absolute bottom-0 left-0 top-0 w-[min(88vw,300px)] bg-card p-5 shadow-lg">
             <p className="mb-5 font-bold text-primary">SERVE HUB Account</p>
             {navigation}

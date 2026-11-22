@@ -32,7 +32,7 @@ export function PublicHeader() {
             </button>
           </Tooltip>
           <Link className="ml-2 rounded-md px-3 py-2 hover:bg-muted" to="/auth/login">Log in</Link>
-          <Link className="ml-1 rounded-md bg-primary px-4 py-2.5 font-semibold text-primary-foreground" to="/auth/register">Register</Link>
+          <Link className="ml-1 rounded-md bg-secondary px-4 py-2.5 font-semibold text-secondary-foreground" to="/auth/register">Register</Link>
         </nav>
         <div className="flex items-center gap-1 lg:hidden">
           <Tooltip label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}>
@@ -47,7 +47,7 @@ export function PublicHeader() {
       </div>
       {open ? (
         <div id="mobile-navigation" className="border-t border-border bg-card px-4 py-4 lg:hidden">
-          <nav className="mx-auto flex max-w-6xl flex-col gap-1 text-sm" aria-label="Mobile navigation">{links}<Link className="rounded-md px-3 py-3 hover:bg-muted" to="/auth/login" onClick={() => setOpen(false)}>Log in</Link><Link className="mt-2 rounded-md bg-primary px-4 py-3 text-center font-semibold text-primary-foreground" to="/auth/register" onClick={() => setOpen(false)}>Register</Link></nav>
+          <nav className="mx-auto flex max-w-6xl flex-col gap-1 text-sm" aria-label="Mobile navigation">{links}<Link className="rounded-md px-3 py-3 hover:bg-muted" to="/auth/login" onClick={() => setOpen(false)}>Log in</Link><Link className="mt-2 rounded-md bg-secondary px-4 py-3 text-center font-semibold text-secondary-foreground" to="/auth/register" onClick={() => setOpen(false)}>Register</Link></nav>
         </div>
       ) : null}
     </header>

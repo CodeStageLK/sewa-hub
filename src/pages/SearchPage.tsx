@@ -216,7 +216,7 @@ export function SearchPage() {
 
       {mobileFiltersOpen ? (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Provider filters">
-          <button type="button" className="absolute inset-0 bg-primary/40" aria-label="Close filters" onClick={() => setMobileFiltersOpen(false)} />
+          <button type="button" className="absolute inset-0 bg-card-featured-bg/70" aria-label="Close filters" onClick={() => setMobileFiltersOpen(false)} />
           <aside className="absolute bottom-0 right-0 top-0 w-[min(88vw,360px)] overflow-y-auto bg-card p-5 shadow-lg">
             <div className="mb-5 flex justify-end"><button type="button" className="grid h-11 w-11 place-items-center rounded-md hover:bg-muted" aria-label="Close filters" onClick={() => setMobileFiltersOpen(false)}><X className="h-5 w-5" /></button></div>
             {filterPanel()}
