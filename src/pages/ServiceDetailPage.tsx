@@ -17,7 +17,7 @@ export function ServiceDetailPage() {
 
   useEffect(() => {
     if (serviceQuery.data) {
-      setPageSeo(serviceQuery.data.name, serviceQuery.data.description ?? `Learn about ${serviceQuery.data.name} on SERVE HUB.`);
+      setPageSeo(serviceQuery.data.name, serviceQuery.data.description ?? `Learn about ${serviceQuery.data.name} on SEWA HUB.`);
       setCanonicalUrl(`/services/${encodeURIComponent(serviceQuery.data.slug)}`);
     }
   }, [serviceQuery.data]);

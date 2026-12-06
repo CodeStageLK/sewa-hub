@@ -18,7 +18,7 @@ export function ProviderDetailPage() {
 
   useEffect(() => {
     if (providerQuery.data) {
-      setPageSeo(providerQuery.data.displayName, providerQuery.data.description ?? `View ${providerQuery.data.displayName} on SERVE HUB.`);
+      setPageSeo(providerQuery.data.displayName, providerQuery.data.description ?? `View ${providerQuery.data.displayName} on SEWA HUB.`);
       setCanonicalUrl(`/providers/${encodeURIComponent(providerQuery.data.id)}`);
     }
   }, [providerQuery.data]);

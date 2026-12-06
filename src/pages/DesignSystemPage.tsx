@@ -13,7 +13,7 @@ export function DesignSystemPage() {
     <main className="mx-auto max-w-6xl space-y-12 px-4 py-10 sm:px-6">
       <header>
         <p className="text-sm font-semibold uppercase tracking-widest text-secondary">Development reference</p>
-        <h1 className="mt-2 text-4xl font-bold text-primary">SERVE HUB Design System</h1>
+        <h1 className="mt-2 text-4xl font-bold text-primary">SEWA HUB Design System</h1>
       </header>
 
       <section aria-labelledby="colors-heading" className="space-y-4">

@@ -39,7 +39,7 @@ export function LocationSelector({ value, onChange, idPrefix = 'search-location'
   }
 
   return (
-    <div className="grid gap-3 sm:grid-cols-3">
+    <div className="grid gap-3">
       <FormField label="Province" htmlFor={`${idPrefix}-province`}>
         <Select id={`${idPrefix}-province`} value={value.provinceId} onChange={(event) => provinceChanged(event.target.value)}>
           <option value="">All provinces</option>

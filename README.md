@@ -1,7 +1,7 @@
-# SERVE HUB Marketing Website
+# SEWA HUB Marketing Website
 
 Independent public marketing React, Vite and TypeScript application. This
-repository contains the SERVE HUB product website and app overview only.
+repository contains the SEWA HUB product website and app overview only.
 Customer and provider marketplace operations belong in the separate portal.
 
 ## Setup
@@ -36,6 +36,8 @@ The frontend does not access the database or import sibling project source.
 
 - The light/dark mode control saves the choice in this application's browser
   storage.
+- The English/Sinhala selector saves the language locally and passes it to the
+  portal when following marketplace links or submitting a search.
 - Marketplace lists, search, provider profiles and customer/provider accounts:
   `sri-lanka-service-marketplace-portal`
 - Master data, user tracking and provider/administrative operations:

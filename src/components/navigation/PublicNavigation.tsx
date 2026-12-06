@@ -23,7 +23,7 @@ export function PublicHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-card/95 backdrop-blur">
       <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Link className="text-lg font-bold tracking-tight text-primary" to="/" aria-label="SERVE HUB home">SERVE HUB</Link>
+        <Link className="text-lg font-bold tracking-tight text-primary" to="/" aria-label="SEWA HUB home">SEWA HUB</Link>
         <nav className="hidden items-center gap-1 text-sm lg:flex" aria-label="Public navigation">
           {links}
           <Tooltip label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}>
@@ -58,7 +58,7 @@ export function PublicFooter() {
   return (
     <footer className="mt-auto border-t border-border bg-card">
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-foreground-secondary sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <span>© {new Date().getFullYear()} SERVE HUB</span>
+        <span>© {new Date().getFullYear()} SEWA HUB</span>
         <nav className="flex gap-5" aria-label="Footer navigation"><Link to="/about">About</Link><Link to="/help">Help</Link><Link to="/privacy">Privacy</Link></nav>
       </div>
     </footer>

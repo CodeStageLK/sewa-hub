@@ -18,7 +18,7 @@ export function CategoryDetailPage() {
 
   useEffect(() => {
     if (query.data) {
-      setPageSeo(query.data.name, query.data.description ?? `Browse ${query.data.name} services on SERVE HUB.`);
+      setPageSeo(query.data.name, query.data.description ?? `Browse ${query.data.name} services on SEWA HUB.`);
       setCanonicalUrl(`/categories/${encodeURIComponent(query.data.slug)}`);
     }
   }, [query.data]);

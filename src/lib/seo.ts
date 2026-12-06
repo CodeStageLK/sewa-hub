@@ -1,12 +1,12 @@
 export function setPageSeo(title: string, description?: string) {
-  document.title = `${title} | SERVE HUB`;
+  document.title = `${title} | SEWA HUB`;
   let meta = document.querySelector<HTMLMetaElement>('meta[name="description"]');
   if (!meta) {
     meta = document.createElement('meta');
     meta.name = 'description';
     document.head.appendChild(meta);
   }
-  meta.content = description ?? 'Find trusted services and providers across Sri Lanka on SERVE HUB.';
+  meta.content = description ?? 'Find trusted services and providers across Sri Lanka on SEWA HUB.';
 }
 
 export function setCanonicalUrl(path: string) {

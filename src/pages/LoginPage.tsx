@@ -39,7 +39,7 @@ export function LoginPage() {
     <form onSubmit={handleSubmit} className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold text-primary">Log in</h1>
-        <p className="mt-1 text-sm text-foreground">Access your SERV HUB account.</p>
+        <p className="mt-1 text-sm text-foreground">Access your SEWA HUB account.</p>
       </div>
       <FormField label="Email" htmlFor="login-email" required>
         <Input id="login-email" type="email" autoComplete="email" value={email} onChange={(event) => setEmail(event.target.value)} required />

@@ -63,7 +63,7 @@ export function CustomerDashboardLayout() {
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
-            <NavLink to="/" className="font-bold text-primary">SERVE HUB</NavLink>
+            <NavLink to="/" className="font-bold text-primary">SEWA HUB</NavLink>
           </div>
           <div className="flex items-center gap-3">
             <span className="hidden text-sm text-foreground-secondary sm:inline">
@@ -80,7 +80,7 @@ export function CustomerDashboardLayout() {
         <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true" aria-label="Account navigation">
           <button type="button" className="absolute inset-0 bg-card-featured-bg/70" aria-label="Close account navigation" onClick={() => setMobileOpen(false)} />
           <aside className="absolute bottom-0 left-0 top-0 w-[min(88vw,300px)] bg-card p-5 shadow-lg">
-            <p className="mb-5 font-bold text-primary">SERVE HUB Account</p>
+            <p className="mb-5 font-bold text-primary">SEWA HUB Account</p>
             {navigation}
           </aside>
         </div>
